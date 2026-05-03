@@ -26,7 +26,7 @@ An intelligent document processing tool powered by **Google Gemini API** that au
 
 Check out my work and explore my projects:
 
-🌐 **[Visit My Portfolio](https://my-portfolio-git-main-2k22aiml2212190-7670s-projects.vercel.app/)**
+🌐 **[Visit My Portfolio]()**
 
 ## 📊 Stats
 
